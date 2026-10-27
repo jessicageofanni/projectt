@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Project - Survey</title>
+</head>
+<body>
+    <form action="#" method="post" style="border: 2px solid #0a0000; width: 650px; margin: 20px auto; padding: 25px;">
+    <h1 style="text-align: center; color: #0056b3;">Form Project - Survey</h1>
+        <p>
+            &emsp;&emsp;&emsp;&nbsp;
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your name" style="width: 170px;">
+            <label for="major">Major:</label>
+            <input type="text" id="major" name="major" placeholder="Your major" style="width: 170px;">
+        </p>
+        
+        <fieldset style="border-radius: 10px; border: 2px solid #0a0000;">
+            <legend style="color: #0056b3;"><strong>Your Details</strong></legend>
+            
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com"  style="width: 170px;">
+            </p>
+
+            <p>
+                Gender:
+                  <input id="female" type="radio" name="gender" value="f">
+                   <label for="female">Female</label>
+                   <input id="male" type="radio" name="gender" value="m">
+                   <label for="male">Male</label>
+            </p>
+             <p>
+               <label for="grade">Grade:</label>
+                <select id="grade" name="grade" style="width: 170px;">
+                     <option value="freshman">Freshman</option>
+                     <option value="sophomore">Sophomore</option>
+                     <option value="junior">Junior</option>
+                    <option value="senior">Senior</option></select>
+             </p> 
+       </fieldset>
+       <br>
+
+       <fieldset style="border-radius: 10px; border: 2px solid #0a0000;">
+        <legend style="color: #0056b3;"><strong>Semester Feedback</strong></legend>
+        <p>
+          <label for="semester">How is your semester going?</label>
+          <select id="semester" name="semester" style="width: 170px;">
+            <option value="excellent">Excellent</option>
+            <option value="good">Good</option>
+            <option value="average">Average</option>
+            <option value="low">Low</option>
+        </select>
+        </p>
+
+         <p>Which subjects are chellenging? <br>
+            <input type="checkbox" name="subjects" value="web" /> Web
+            <input type="checkbox" name="subjects" value="python" /> Python
+            <input type="checkbox" name="subjects" value="english" /> English
+            <input type="checkbox" name="subjects" value="math" /> Math
+        </p>
+        
+        <p>
+            Favorite day of the week:<br>
+            <input id="monday" type="radio" name="favorite_day" value="monday">
+            <label for="monday">Monday</label>
+            <input id="tuesday" type="radio" name="favorite_day" value="tuesday">
+            <label for="tuesday">Tuesday</label>
+            <input id="wednesday" type="radio" name="favorite_day" value="wednesday">
+            <label for="wednesday">Wednesday</label>
+            <input id="thursday" type="radio" name="favorite_day" value="thursday">
+            <label for="thursday">Thursday</label>
+            <input id="friday" type="radio" name="favorite_day" value="friday">
+            <label for="friday">Friday</label>
+        </p>
+        <p>
+        <label for="comments">Additional Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="20" placeholder="Your feedback..."></textarea>
+        </p>
+    </fieldset> 
+    <br>
+    <p>
+        <input type="submit" value="Submit Survey" style="background-color: #007bff; color: white; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer;">
+    </p>
+</form>
+</body>
+</html>
+            
+
+
