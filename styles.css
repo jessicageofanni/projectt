@@ -1,0 +1,255 @@
+@font-face {
+    font-family: 'Sixtyfour_Convergence';
+    src: url('fonts/SixtyfourConvergence-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'Qwigley';
+    src: url('fonts/Qwigley-Regular.ttf');
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 600px;
+    margin: 20px auto;
+    padding: 5px;
+    border: 2px solid #cc0000;
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-family: 'Sixtyfour_Convergence', 'Sixtyfour Convergence', sans-serif;
+    font-size: 28px;
+    background-color: #87cefa;
+    text-align: center;
+    padding: 8px 10px 10px 10px;
+    margin: 0px;
+    border-radius: 8px 8px 0px 0px;
+    letter-spacing: 0.05em;
+    word-spacing: 0.35em;
+}
+
+h1 > span {
+    display: inline-block;
+    border-bottom: 2px solid #0000cc;
+    line-height: 0.85;
+}
+
+.small-roject {
+    font-size: 17px;
+}
+
+.information {
+    background-color: #fff3b0;
+    padding: 6px 10px;
+    margin: 0px 0px 10px 0px;
+    border-radius: 0px;
+    text-align: left;
+    font-size: 11px;
+    color: #5c3a21;
+}
+
+.top-bar {
+    margin: 0px;
+}
+
+.information input[type="text"] {
+    width: 100px;
+    height: 15px;
+    margin: 0px 8px 0px 3px;
+    padding: 1px 4px;
+    font-size: 11px;
+    border: 1px solid #b5a642;
+    border-radius: 3px;
+    background-color: #ffffff;
+}
+
+.top-button {
+    background-color: #1e90ff;
+    color: #ffffff;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    box-shadow: 2px 2px 3px #888888;
+    cursor: pointer;
+}
+
+.surv {
+    background-color: #dcebfa;
+    text-align: center;
+    padding: 10px 15px 10px 15px;
+    margin: 0px;
+}
+
+.survey-title {
+    display: inline-block;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 30px;
+    color: #000044;
+    letter-spacing: 0.70em;
+    border-bottom: 2px solid #000044;
+    line-height: 0.85;
+    padding-bottom: 1px;
+    margin: 0px 0px 4px 0px;
+}
+
+.big {
+    font-size: 40px;
+}
+
+.credits {
+    font-family: 'Qwigley', cursive;
+    font-size: 20px;
+    color: #000044;
+    line-height: 1.1em;
+    margin: 2px 0px 0px 0px;
+}
+
+.section-white {
+    background-color: #ffffff;
+    padding: 12px 10px 16px 10px;
+}
+
+.section-blue {
+    background-color: #dcebfa;
+    padding: 10px 10px 16px 10px;
+}
+
+/* 5. Fieldsets */
+fieldset {
+    border-radius: 8px;
+    padding: 10px 15px 14px 15px;
+    margin: 0px;
+    box-shadow: 3px 3px 5px #999999;
+}
+
+fieldset p {
+    font-size: 12px;
+    line-height: 1.45em;
+    margin: 6px 0px;
+}
+
+legend {
+    color: #ffffff;
+    padding: 3px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.details {
+    background-color: #d8f3dc;
+    border: 1.5px solid #2d6a4f;
+    color: #1b4332;
+}
+
+.detail {
+    background-color: #388e3c;
+}
+
+.details input[type="email"] {
+    width: 110px;
+    padding: 2px 5px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+}
+
+.details select {
+    padding: 2px 6px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.question {
+    background-color: #ffedd8;
+    border: 1.5px solid #e09f3e;
+    color: #5c3a21;
+}
+
+.question legend {
+    background-color: #f39c12;
+}
+
+.question select {
+    padding: 2px 6px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    background-color: #ffffff;
+    margin-left: 5px;
+}
+
+.red-day {
+    color: #cc0000;
+    margin-right: 6px;
+}
+
+.black-day, .black-text {
+    color: #333333;
+    margin-right: 6px;
+}
+
+textarea {
+    width: 58%;
+    height: 60px;
+    padding: 5px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    margin-top: 4px;
+    background-color: #ffffff;
+}
+
+.footer {
+    background-color: #dcebfa;
+    padding: 5px 10px;
+    margin: 8px 0px 4px 0px;
+}
+
+#bottom {
+    margin: 0px;
+}
+
+#bottom a {
+    font-size: 12px;
+    font-weight: bold;
+    color: #0000cc;
+}
+
+.footer-btn-area {
+    background-color: #ffffff;
+    padding: 4px 10px 8px 10px;
+    border-radius: 0px 0px 8px 8px;
+}
+
+.submit-button {
+    background-color: #388e3c;
+    color: #ffffff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 11px;
+    box-shadow: 2px 2px 4px #888888;
+    cursor: pointer;
+}
+
+.surv h2, .survey-title {
+    display: inline-block;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 26px;
+    color: #000044;
+    letter-spacing: 0.25em;
+    text-decoration: none;
+    border-bottom: 2px solid #000044;
+    line-height: 0.85;
+    padding-bottom: 1px;
+    margin: 0px 0px 4px 0px;
+}
