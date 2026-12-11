@@ -88,20 +88,27 @@ h1 > span {
     margin: 0px;
 }
 
-.survey-title {
+.surv h2, .survey-title {
     display: inline-block;
     font-family: "Times New Roman", Times, serif;
-    font-size: 30px;
-    color: #000044;
-    letter-spacing: 0.70em;
-    border-bottom: 2px solid #000044;
-    line-height: 0.85;
-    padding-bottom: 1px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #232370;
+    letter-spacing: 0.65em;
+    word-spacing:20px;
+    text-decoration: underline;
+    border-bottom: none;
+    line-height: 1.05;
     margin: 0px 0px 4px 0px;
 }
 
-.big {
-    font-size: 40px;
+
+.big{
+    font-size: 48px;
+}
+
+.survey-title span::first-letter {
+    font-size: 180%;
 }
 
 .credits {
@@ -122,7 +129,6 @@ h1 > span {
     padding: 10px 10px 16px 10px;
 }
 
-/* 5. Fieldsets */
 fieldset {
     border-radius: 8px;
     padding: 10px 15px 14px 15px;
@@ -143,7 +149,6 @@ legend {
     font-size: 12px;
     font-weight: bold;
 }
-
 
 .details {
     background-color: #d8f3dc;
@@ -172,7 +177,7 @@ legend {
 .question {
     background-color: #ffedd8;
     border: 1.5px solid #e09f3e;
-    color: #5c3a21;
+    color: #232370;
 }
 
 .question legend {
@@ -241,15 +246,8 @@ textarea {
     cursor: pointer;
 }
 
-.surv h2, .survey-title {
-    display: inline-block;
-    font-family: "Times New Roman", Times, serif;
-    font-size: 26px;
-    color: #000044;
-    letter-spacing: 0.25em;
-    text-decoration: none;
-    border-bottom: 2px solid #000044;
-    line-height: 0.85;
-    padding-bottom: 1px;
-    margin: 0px 0px 4px 0px;
+.greeting-text {
+    margin: 6px 0px 0px 0px;
+    font-size: 11px;
+    color: #333333;
 }
